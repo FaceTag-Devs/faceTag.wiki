@@ -1,68 +1,55 @@
+FaceTag Terms of Service
+Last Updated: November 29, 2025
+
 1. Acceptance of Terms
-By creating an account or using FaceTag, you confirm that you:
+By downloading, accessing, or using FaceTag ("Service"), you agree to be bound by these Terms. If you do not agree to these terms, you must not use the Service.
 
-Are at least 13 years of age .
-Have the authority to agree to these Terms.
-Have read, understood, and accepted all listed conditions.
-We may update these Terms periodically. The most current version will always be available in the app or on our website.
+2. Eligibility
+You must be at least 13 years old to use FaceTag. You agree to provide accurate information when creating an account and to keep your login credentials secure.
 
-2. Description of Service
-FaceTag is a self‑improvement and lifestyle app designed to help users track habits, reflect on personal growth, and reach wellness goals.
-We may add, modify, or remove features to improve the user experience. Some features may vary depending on your device or subscription type.
+3. User Conduct (Zero Tolerance Policy)
+FaceTag is a safe space for self-improvement. You agree NOT to post, upload, or transmit content that is:
 
-3. User Accounts
-To access certain features, you may need to create an account.
+Illegal, hateful, harassing, or defamatory.
 
-By doing so, you agree to:
+Sexually explicit or pornographic.
 
-Provide accurate, current, and complete information.
-Keep your login credentials secure.
-Take responsibility for all activities under your account.
+Spam, scams, or malicious code.
 
-We reserve the right to suspend or terminate accounts that violate these Terms or misuse the app.
+Enforcement: We reserve the right to immediately suspend or terminate any account found violating these rules without prior notice.
 
-4. Acceptable Use
-You agree not to:
+4. Payments, Access & Refund Policy
+Secure Processing: All financial transactions are processed via secure, PCI-DSS compliant third-party payment processors.
 
-Use FaceTag for unlawful, fraudulent, or harmful purposes.
-Attempt to reverse engineer, decompile, or copy any part of the app.
-Post or transmit inappropriate, misleading, or offensive content.
-Interfere with FaceTag’s security, servers, or networks.
-Basically: Be kind, be honest, and don’t try to break our app — we promise to return the favor.
+Manual Renewal Only (No Auto-Billing): FaceTag operates on a non-recurring payment model. If you purchase a subscription or premium access pass, it is valid for the specified period only.
+
+No Automatic Charges: We will never automatically charge your card or account.
+
+Renewal: To continue using premium features after your period expires, you must manually purchase a new pass.
+
+Refunds: Because our service offers immediate access to digital goods, all sales are final. Refunds are granted only at the sole discretion of FaceTag or in accordance with applicable consumer protection laws.
 
 5. Intellectual Property Rights
-All content, designs, logos, trademarks, features, and technology within FaceTag are the property of FaceTag or its licensors.
-You are granted a limited, personal, non-transferable, non-exclusive license to use the app only for lawful personal use.
+All content, features, and functionality (including but not limited to the "FaceTag" name, logo, software, and design) are the exclusive property of FaceTag and its developers. You are granted a limited license to use the app for personal, non-commercial use only. You may not copy, modify, or distribute the app's code or design.
 
-Under no circumstances does this license transfer ownership of any intellectual property to you.
+6. Health Disclaimer
+FaceTag is for informational and self-improvement purposes only. It is not a medical device and does not provide medical advice, diagnosis, or treatment. Always consult a qualified professional for health concerns.
 
-6. Subscriptions and Payments
-If FaceTag offers paid features or subscription‑based access:
+7. Payment Data & Security
+We value your trust in providing us your Personal Information, thus we use commercially acceptable means of protecting it.
 
-All payments are processed securely through PayPal.
-Payment terms and pricing will be clearly displayed before checkout.
-There are no automatic renewals. Each subscription or access period must be purchased manually if you wish to continue using premium features.
-Prices may change, but any updates will be communicated before they take effect.
-Refunds or payment disputes are handled in accordance with PayPal’s policies and applicable consumer protection laws.
-Your purchase through PayPal serves as proof of acceptance of these terms and our payment conditions.
+Third-Party Processing: We use third-party services for payment processing (e.g., secure payment gateways).
 
-7. Privacy
-Your use of FaceTag is also governed by our Privacy Policy, which explains how we collect, use, and protect your information. Please review it carefully.
+No Storage of Card Details: We will not store or collect your payment card details. That information is provided directly to our third-party payment processors.
 
-8. Termination
-You may stop using FaceTag at any time.
-We may suspend or delete your account if you violate these Terms, engage in harmful behavior, or misuse the app.
+Governance: The use of your personal information by these processors is governed by their own Privacy Policy.
 
-Upon termination, all rights granted to you under these Terms will cease immediately.
+Security Standards: These processors adhere to the standards set by PCI-DSS as managed by the PCI Security Standards Council (a joint effort of brands like Visa, Mastercard, American Express, and Discover) to ensure the secure handling of payment information.
 
-9. Disclaimers
-FaceTag is provided “as is,” without warranties or guarantees of any kind, either express or implied.
+8. Limitation of Liability
+To the maximum extent permitted by law, FaceTag is provided "AS IS" without warranties of any kind. We are not liable for any indirect damages, data loss, or service interruptions resulting from your use of the app.
 
-We strive for accuracy and reliability, but we do not guarantee that:
+9. Contact Us
+If you have any questions about these Terms, please contact us at:
 
-The app will always be error‑free or uninterrupted.
-The information provided will always fit every individual’s specific needs.
-FaceTag is a self‑improvement support tool, not a medical, psychological, or professional advice service. Always consult a qualified professional for mental or physical health concerns.
-
-FaceTag and its team shall not be liable for any indirect, incidental, or consequential damages resulting from your use of the app.
-Our overall liability shall not exceed the amount paid by you (if any) for the services during the twelve months preceding the claim.
+Email: Glowtagstudio@gmail.com
