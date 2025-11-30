@@ -46,13 +46,12 @@ Facetag is an **Android app** built using modern technology:
 ## 📧 Contact
 
 For support, feedback, or questions:
-**Email:** [[facetag.dev.team@gmail.com](mailto:facetag.dev.team@gmail.com)](mailto:facetag.dev.team@gmail.com)
-
+https://glowtagstu.web.app/contact
 ---
 
 ## 📄 Version
 
-Facetag v1.0 — Initial public release
+Facetag v1.0 — public release
 
 ---
 
